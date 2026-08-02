@@ -1,0 +1,9 @@
+{
+  "python.defaultInterpreterPath": "c:/Users/HP/Desktop/acc system/.venv312/Scripts/python.exe",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/backend",
+    "${workspaceFolder}"
+  ],
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.diagnosticMode": "workspace"
+}

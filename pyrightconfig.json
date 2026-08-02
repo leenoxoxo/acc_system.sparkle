@@ -1,0 +1,8 @@
+{
+  "include": ["backend"],
+  "extraPaths": [".", "backend"],
+  "venvPath": "c:/Users/HP/Desktop/acc system",
+  "venv": ".venv312",
+  "pythonVersion": "3.12",
+  "typeCheckingMode": "basic"
+}

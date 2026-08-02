@@ -1,0 +1,1 @@
+"""Accounting system backend package."""
